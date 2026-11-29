@@ -389,7 +389,7 @@ main{padding-top:14px}
 button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #aaa;outline-offset:2px}
 select option:checked{color:#fff;background:#555}
 ::selection{background:#666;color:#fff}
-.card .card-portrait>img.portrait{position:absolute;left:var(--portrait-inset,1px);top:var(--portrait-inset,1px);width:var(--portrait-content-size,64px);height:var(--portrait-content-size,64px);max-width:none;border:0;outline:0;box-sizing:content-box}</style><script type="text/javascript" nonce="61810e54dbe74bdb8f265c88b75" src="//local.adguard.org?ts=1795885995972&amp;type=content-script&amp;dmn=chatgpt.com&amp;url=https%3A%2F%2Fchatgpt.com%2Fbackend-api%2Festuary%2Fcontent%3Fid%3Dfile_0000000028d08209b7b57a0fdaab2ce2%26ts%3D498857%26p%3Dfs%26cid%3D1%26sig%3D6aa11748a7fbd5db1acd0fee164231c1d5a8e0dcfc5a22be737b4b5e95ab98a8%26v%3D0&amp;app=chrome.exe&amp;css=2&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1&amp;stealth=1&amp;st-dnt"></script><script type="text/javascript" nonce="61810e54dbe74bdb8f265c88b75" src="//local.adguard.org?ts=1795885995972&amp;name=AdGuard%20Extra&amp;name=AdGuard%20Popup%20Blocker&amp;type=user-script"></script></head>
+.card .card-portrait>img.portrait{position:absolute;left:var(--portrait-inset,1px);top:var(--portrait-inset,1px);width:var(--portrait-content-size,64px);height:var(--portrait-content-size,64px);max-width:none;border:0;outline:0;box-sizing:content-box}</style><script type="text/javascript" nonce="61810e54dbe74bdb8f265c88b75" src="//local.adguard.org?ts=1795939994343&amp;type=content-script&amp;dmn=chatgpt.com&amp;url=https%3A%2F%2Fchatgpt.com%2Fbackend-api%2Festuary%2Fcontent%3Fid%3Dfile_000000005a7c81fabca05972d017c5dc%26ts%3D498872%26p%3Dfs%26cid%3D1%26sig%3Da74bcbd1f6193f4bca8daf226545594c13b82004776adeae036060eaf4bf6276%26v%3D0&amp;app=chrome.exe&amp;css=2&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1&amp;stealth=1&amp;st-dnt"></script><script type="text/javascript" nonce="61810e54dbe74bdb8f265c88b75" src="//local.adguard.org?ts=1795939994343&amp;name=AdGuard%20Extra&amp;name=AdGuard%20Popup%20Blocker&amp;type=user-script"></script></head>
 <body>
 <header class="introduction">
 <p>『FRONT MISSION ALTERNATIVE』（SLPS 00953）のメッセージ集。原版の表示命令から、本文・人物名・顔画像・通信文字列の対応を整理しています。</p>
@@ -405,7 +405,7 @@ select option:checked{color:#fff;background:#555}
 <p class="filter-disabled-note" id="unlinked-filter-note" hidden>このタブでは本文検索と場面だけで絞り込みます。ほかの条件は保持します。</p>
 <p id="filter-expression" class="filter-expression" role="status" aria-live="polite"></p>
 <div class="toolbar"><div class="results-summary"><div id="results" role="status" aria-live="polite">読み込み中…</div><span id="virtual-status" class="virtual-status" hidden title="ブラウザーのページ内検索や一括選択は描画範囲が対象です。本文検索は全件を検索します。">仮想スクロール中</span></div><div class="actions"><div class="mode"><label for="reading-mode">並び順</label><select id="reading-mode"><option value="native">原版データ順</option><option value="progression" selected>ゲーム進行順</option></select></div><div class="mode"><label for="page-size">表示件数</label><select id="page-size"><option value="50">50件</option><option value="100">100件</option><option value="200">200件</option><option value="all">すべて</option><option value="custom">任意の件数</option></select></div><div id="custom-size-controls" class="mode" hidden><label for="custom-page-size">件数</label><input id="custom-page-size" type="number" min="1" step="1" value="50" style="width:7em;background:#181818;color:var(--ink);border:1px solid var(--border);border-radius:5px;padding:6px"><button id="apply-page-size">適用</button></div><span id="page-size-error" class="warning" role="status" hidden>1以上の整数を入力してください。</span><button id="reset">絞り込み解除</button></div></div>
-<div class="view-options"><details class="view-panel display-settings" id="display-settings"><summary>表示設定<span id="display-current" class="view-option-caption"></span></summary><div class="view-panel-body"><div class="reading-mode"><label for="message-font">字体</label><select id="message-font"><option value="standard" selected>標準の字体</option><option value="game">ゲームの字体</option></select><label for="window-color">カラー</label><select id="window-color"><option value="gray" selected>グレー</option><option value="green">グリーン</option><option value="amber">アンバー</option><option value="custom">ユーザー設定</option></select><label class="portrait-effect-control"><input id="portrait-effects" type="checkbox">顔画像の演出</label><label class="portrait-effect-control"><input id="native-arrows" type="checkbox">ページ送り矢印</label></div>
+<div class="view-options"><details class="view-panel display-settings" id="display-settings"><summary>表示設定<span id="display-current" class="view-option-caption"></span></summary><div class="view-panel-body"><div class="reading-mode"><label for="message-font">字体</label><select id="message-font"><option value="standard" selected>標準</option><option value="game">ゲーム</option></select><label for="window-color">配色</label><select id="window-color"><option value="gray" selected>グレー</option><option value="green">グリーン</option><option value="amber">アンバー</option><option value="custom">カスタム</option></select><label class="portrait-effect-control"><input id="link-headers" type="checkbox">通信ヘッダー</label><label class="portrait-effect-control"><input id="portrait-effects" type="checkbox">画像演出</label><label class="portrait-effect-control"><input id="native-arrows" type="checkbox">送り矢印</label></div>
 <div id="native-custom-colors" class="native-color-fields" hidden><fieldset><legend>ベース</legend><label><span>R</span><input id="native-base-0" type="range" min="0" max="254" step="2" value="128" aria-label="ベース R"><input id="native-base-0-value" type="number" min="0" max="254" step="2" value="128" aria-label="ベース R 数値"></label><label><span>G</span><input id="native-base-1" type="range" min="0" max="254" step="2" value="128" aria-label="ベース G"><input id="native-base-1-value" type="number" min="0" max="254" step="2" value="128" aria-label="ベース G 数値"></label><label><span>B</span><input id="native-base-2" type="range" min="0" max="254" step="2" value="128" aria-label="ベース B"><input id="native-base-2-value" type="number" min="0" max="254" step="2" value="128" aria-label="ベース B 数値"></label></fieldset><fieldset><legend>テキスト</legend><label><span>R</span><input id="native-text-0" type="range" min="0" max="254" step="2" value="128" aria-label="テキスト R"><input id="native-text-0-value" type="number" min="0" max="254" step="2" value="128" aria-label="テキスト R 数値"></label><label><span>G</span><input id="native-text-1" type="range" min="0" max="254" step="2" value="128" aria-label="テキスト G"><input id="native-text-1-value" type="number" min="0" max="254" step="2" value="128" aria-label="テキスト G 数値"></label><label><span>B</span><input id="native-text-2" type="range" min="0" max="254" step="2" value="128" aria-label="テキスト B"><input id="native-text-2-value" type="number" min="0" max="254" step="2" value="128" aria-label="テキスト B 数値"></label></fieldset><div class="native-color-reset-row"><button id="native-color-reset" type="button">リセット</button></div></div></div></details>
 <details class="method view-panel" id="about-list"><summary>この一覧について</summary><div class="inside">
 <dl class="about-terms">
@@ -1460,12 +1460,13 @@ const WINDOW_HEADER=DATA.window_header,PIXEL_LINKS=new Set(),ACTIVE_LINKS=new Se
 const HEADER_TIMING=WINDOW_HEADER.scrolling;
 const HEADER_BITMAPS=new Map();
 let headerTimer=null;
+function linkHeadersEnabled(){return $('link-headers').checked;}
 function headerNow(){return typeof performance==='object'&&typeof performance.now==='function'?performance.now():Date.now();}
 const linkObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
  const now=headerNow();
  for(const entry of entries){
   const p=LINK_BY_NODE.get(entry.target);if(!p||!PIXEL_LINKS.has(p))continue;
-  if(entry.isIntersecting)syncLinkGeometry(p);
+  if(entry.isIntersecting&&linkHeadersEnabled())syncLinkGeometry(p);
   setLinkVisible(p,entry.isIntersecting,now);
  }
  scheduleHeaderClock();
@@ -1484,7 +1485,7 @@ function messageWindowHeader(group){
 }
 function linkHeader(text){
  const wrapper=element('div','link-header'),surface=element('span','link-surface'),canvas=element('canvas','link-pixels'),textClip=element('span','link-text-clip'),standardTrack=element('span','link-standard-track'),copy=element('span','link-text',text),repeat=element('span','link-repeat',text+text);
- wrapper.dataset.headerText=text;wrapper.setAttribute('aria-label','通信ヘッダー：'+text);
+ wrapper.dataset.headerText=text;wrapper.setAttribute('aria-label','通信ヘッダー：'+text);wrapper.hidden=!linkHeadersEnabled();
  canvas.width=canvas.height=1;canvas.setAttribute('aria-hidden','true');
  repeat.setAttribute('aria-hidden','true');standardTrack.append(copy,repeat);textClip.append(standardTrack);surface.append(canvas,textClip);wrapper.append(surface);
  const kind=text===WINDOW_HEADER.large_window.text?'large':'small';
@@ -1519,6 +1520,7 @@ function headerBitmap(text,ink){
  ctx.putImageData(image,0,0);HEADER_BITMAPS.set(key,canvas);return canvas;
 }
 function syncLinkGeometry(p){
+ if(p.wrapper.hidden)return;
  if(p.nativeWindow?.active){nativeLinkGeometry(p);return;}
  const viewport=pixelViewport(),game=pixelGameMode();setLinkMode(p,game);
  const deviceDot=headerDeviceDot(viewport),dot=deviceDot/viewport.ratio,sourceWidth=Array.from(p.text).length*NAME_FONT.advance;
@@ -1551,7 +1553,7 @@ function syncLinkGeometry(p){
  paintHeaderPhase(p);
 }
 function paintHeaderPhase(p){
- if(!p.sourceClipWidth)return;
+ if(p.wrapper.hidden||!p.sourceClipWidth)return;
  const advance=p.mode?p.gameAdvance:p.standardAdvance;
  p.standardTrack.style.transform='';
  if(!p.selectionPaused)p.textClip.scrollLeft=p.phase*advance;
@@ -1578,6 +1580,7 @@ function advanceLink(p,now){
  p.phase=Math.floor(counter/p.timing.updates_per_character);paintHeaderPhase(p);
 }
 function setLinkVisible(p,visible,now=headerNow()){
+ visible=!!visible&&linkHeadersEnabled();
  if(p.visible===visible)return;
  if(p.visible&&p.lastTime!==null)advanceLink(p,now);
  p.visible=visible;p.lastTime=visible&&!document.hidden&&!p.selectionPaused?now:null;
@@ -1640,14 +1643,17 @@ function tickHeaderClock(){
  const now=headerNow();for(const p of ACTIVE_LINKS)advanceLink(p,now);scheduleHeaderClock();
 }
 function syncLinkHeaders(){
- const game=pixelGameMode(),now=headerNow();
+ const game=pixelGameMode(),now=headerNow(),shown=linkHeadersEnabled();
  for(const p of PIXEL_LINKS){
+  if(!shown){setLinkVisible(p,false,now);p.wrapper.hidden=true;continue;}
+  const wasHidden=p.wrapper.hidden;p.wrapper.hidden=false;
   setLinkMode(p,game);
-  if(!linkObserver)setLinkVisible(p,fallbackLinkVisible(p),now);
+  if(wasHidden||!linkObserver)setLinkVisible(p,fallbackLinkVisible(p),now);
   if(p.visible)syncLinkGeometry(p);
  }
  scheduleHeaderClock();
 }
+$('link-headers').addEventListener('change',syncLinkHeaders);
 function activateLinkHeaders(){
  if(linkObserver)for(const p of PIXEL_LINKS)linkObserver.observe(p.wrapper);
  else syncLinkHeaders();
@@ -2095,7 +2101,7 @@ function card(g){
   const frame=element('div','card-portrait'),img=element('img','portrait');img.src=DATA.assets[g.image];img.alt=g.presentation==='SOUND ONLY'?'SOUND ONLYの原画像':`指定された顔画像（表示名 ${g.name||'空欄'}）`;img.width=64;img.height=64;img.loading='lazy';frame.append(img);top.append(frame);registerPortraitEffect(frame,img,g);
  }else{const frame=element('div','card-portrait');frame.append(element('div','portrait no-portrait','?'));top.append(frame);}
  const meta=element('div','card-message-head'),annotation=review?(fallback?'（代替表示）':alias?'（番号参照の例外）':callerUnknown?'（入力元未確認を含む）':'（発生条件未確認）'):'';
- const title=bound&&g.name?pixelNameTitle(g.flow?'h3':'h2',g.name,annotation):element(g.flow?'h3':'h2','name'+(!g.name?' blank':''),bound?'（名前表示なし）'+annotation:'表示名・画像 未割当');meta.append(title);if(bound){const header=messageWindowHeader(g);if(header)meta.append(linkHeader(header));}top.append(meta);
+ const title=bound&&g.name?pixelNameTitle(g.flow?'h3':'h2',g.name,annotation):element(g.flow?'h3':'h2','name'+(!g.name?' blank':''),bound?(g.presentation==='SOUND ONLY'?'':'（名前表示なし）')+annotation:'表示名・画像 未割当');meta.append(title);if(bound){const header=messageWindowHeader(g);if(header)meta.append(linkHeader(header));}top.append(meta);
  const tags=element('div','tags card-tags');c.append(tags);
  const tag=(t,cls='')=>{const node=element('span','tag '+cls,t);tags.append(node);return node;};
  if(g.search_page_span)tag('ページをまたぐ一致');
@@ -2364,12 +2370,12 @@ $('reset').addEventListener('click',resetBooleanFilters);
 $('prev').addEventListener('click',()=>{page--;render();$('results').scrollIntoView({block:'start'});});$('next').addEventListener('click',()=>{page++;render();$('results').scrollIntoView({block:'start'});});
 
 function refreshDisplaySummary(){
- const font=$('message-font').value==='game'?'ゲーム字体':'標準字体';
- const color={gray:'グレー',green:'グリーン',amber:'アンバー',custom:'ユーザー設定'}[$('window-color').value]||'';
- const parts=[font,color];if($('portrait-effects').checked)parts.push('演出ON');if($('native-arrows').checked&&pixelGameMode())parts.push('矢印ON');
+ const font=$('message-font').value==='game'?'ゲーム':'標準';
+ const color={gray:'グレー',green:'グリーン',amber:'アンバー',custom:'カスタム'}[$('window-color').value]||'';
+ const parts=[font,color];if(!$('link-headers').checked)parts.push('ヘッダー非表示');if($('portrait-effects').checked)parts.push('画像演出ON');if($('native-arrows').checked&&pixelGameMode())parts.push('送り矢印ON');
  const text=parts.join(' · ');if($('display-current').textContent!==text)$('display-current').textContent=text;
 }
-for(const id of ['message-font','window-color','portrait-effects','native-arrows'])$(id).addEventListener('change',refreshDisplaySummary);
+for(const id of ['message-font','window-color','link-headers','portrait-effects','native-arrows'])$(id).addEventListener('change',refreshDisplaySummary);
 $('message-font').addEventListener('change',syncPixelMessages);
 render();refreshDisplaySummary();
 
